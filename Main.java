@@ -7,9 +7,8 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         boolean running = true;
 
-        System.out.println("======================================");
         System.out.println("   Welcome to Expense Tracker App!    ");
-        System.out.println("======================================");
+        System.out.println();
 
         while (running) {
             System.out.println("\nMenu:");
@@ -48,7 +47,7 @@ public class Main {
                     if (expenses.isEmpty()) {
                         System.out.println("No expenses found.");
                     } else {
-                        System.out.println("\n--- All Expenses ---");
+                        System.out.println("\n All Expenses ");
                         for (Expense e : expenses) {
                             System.out.println(e);
                         }
@@ -76,7 +75,7 @@ public class Main {
                     break;
                 case 5:
                     running = false;
-                    System.out.println("Exiting the application... Goodbye!");
+                    System.out.println("Exiting.....");
                     break;
                 default:
                     System.out.println("Invalid choice. Please select from 1 to 5.");
