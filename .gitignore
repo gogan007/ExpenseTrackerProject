@@ -1,0 +1,17 @@
+# Database Connection
+DBConnection.java
+
+# PostgreSQL JDBC Driver
+postgresql-42.7.13.jar
+
+# Compiled Java files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
